@@ -95,7 +95,7 @@
     "mariadb": "^3.4.1",
     "memcached": "^2.2.2",
     "microtime": "^3.0.0",
-    "mongoose": "^8.13.2",
+    "mongoose": "^8.24.1",
     "mysql": "^2.17.1",
     "oracledb": "^6.2.0",
     "paraphrase": "1.8.0",
