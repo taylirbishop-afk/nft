@@ -121,7 +121,7 @@
     "rxjs": "^7.8.2",
     "saslprep": "^1.0.3",
     "semver": "^7.5.2",
-    "sequelize": "^6.29.0",
+    "sequelize": "^6.37.8",
     "serialport": "^13.0.0",
     "sharp": "^0.34.3",
     "shiki": "^0.14.5",
