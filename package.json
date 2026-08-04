@@ -79,7 +79,7 @@
     "firebase-admin": "^13.2.0",
     "fluent-ffmpeg": "^2.1.2",
     "geo-tz": "^7.0.1",
-    "geoip-lite": "^1.4.10",
+    "geoip-lite": "^2.0.3",
     "graphql": "^16.10.0",
     "hot-shots": "^10.2.1",
     "ioredis": "^5.6.0",
